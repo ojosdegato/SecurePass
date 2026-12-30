@@ -1,0 +1,11 @@
+Package: securepass
+Version: 2.0.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.14), python3.14 (>= 3.14.4), python3-pyside6.qtwidgets (>= 6.10), python3-zxcvbn (>= 4.5)
+Maintainer: Javier Cachón Garrido <elcomandodelgeek@gmail.com>
+Homepage: https://github.com/ojosdegato/SecurePass
+Description: Generador local de contraseñas y frases de acceso
+ Aplicación de escritorio con Qt para generar y analizar contraseñas,
+ preparar lotes de claves y crear códigos PIN sin conexión a Internet.
